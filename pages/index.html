@@ -46,7 +46,7 @@
                         <li>
                             <button class="product-button" id="product-button-1">
                                 <div class="item-id" item-id="01">
-                                    <img src="/components/vietnam.jpg" alt="Coffee">
+                                    <img src="../components/vietnam.jpg" alt="Coffee">
                                     <div class="button-content">
                                         <h3 class="pop-up-header">ベトナム　ロブスタ</h3>
                                         <p class="description">苦みとコクの強いベトナムの</br>ロブスタを100%利用しています！</p>
@@ -58,7 +58,7 @@
                         <li>
                             <button class="product-button" id="product-button-2">
                                 <div class="item-id" item-id="02">
-                                    <img src="/components/brazil.jpg" alt="Coffee">
+                                    <img src="../components/brazil.jpg" alt="Coffee">
                                     <div class="button-content">
                                         <h3 class="pop-up-header">ブラジル No2</h3>
                                         <p class="description">ブラジルの欠点豆（雑味の原因）が</br>一番少ない柔らかい美味しさの</br>初心者にもオススメのコーヒーです！</p>
@@ -113,7 +113,7 @@
                         <li>
                             <button class="product-button" id="product-button-6">
                                 <div class="item-id" item-id="06">
-                                    <img src="/components/earl_grey.jpg" alt="Tea">
+                                    <img src="../components/earl_grey.jpg" alt="Tea">
                                     <div class="button-content">
                                         <h3 class="pop-up-header">アールグレイ</h3>
                                         <p class="description">香り高い紅茶で、ベルガモットの</br>香りが特徴です。リラックスした</br>ひとときを楽しめます。</p>
@@ -153,13 +153,11 @@
         <footer>
             <p>&copy; 2023 Stars Cafe. All rights reserved.</p>
         </footer>
-        
-    </body>
 
-    <div class="insert-cart-container" id="insert-cart-container">
-        <div class="insert-cart-content" item-id=" " price=" ">
+        <div class="insert-cart-container" id="insert-cart-container">
+            <div class="insert-cart-content" data-item-id="" data-price="">
             <h2 id="set-pop-up-header"> </h2>
-            <img src=" " alt="Coffee">
+            <img src="../components/coffee-icon.svg" alt="Coffee">
             <p>現在コーヒーの選択肢が限られています。</br>**映像と実物がことなります。**</p>
             <div class="radio-form">
                 <input type="radio" name="select" id="option-1" value = "ice" disabled>
@@ -187,11 +185,10 @@
             </div>
             <div class="quantity">
 
-                <button class="decrement-btn" onclick="decrement()">-</button>
+                <button class="decrement-btn" type="button">-</button>
 
-                <!-- <label for="quantity">Quantity:</label> -->
-                <input type="number" id="quantity" name="quantity" value="0">
-                <button class="increment-btn" onclick="increment()">+</button>
+                <input type="number" id="quantity" name="quantity" value="1" min="1">
+                <button class="increment-btn" type="button">+</button>
 
             </div>
             <div class="button-line">
@@ -215,11 +212,8 @@
                 </button>
             </div>
 
+            </div>
         </div>
-    <!-- <script src="../scripts/addToCart.js"></script> -->
-
-    </div>
-    <!-- <script src="../scripts/addToCart.js"></script> -->
-    <script lang="js" src="../scripts/main.js"></script>
-
+        <script type="module" src="../scripts/pages/indexPage.js"></script>
+    </body>
 </html>
