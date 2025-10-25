@@ -1,14 +1,14 @@
 # Stars Cafe
 
-Stars Cafe is a full-stack sample application for a specialty coffee shop. It demonstrates how to build a modular static front-end paired with a cleanly architected Node.js/Express API that persists orders to a MySQL database. The codebase emphasises readability, SOLID principles, and a layered architecture suitable for technical interviews and production hardening.
+Stars Cafe is a full-stack sample application for a specialty coffee shop. It demonstrates how to build a modular static front-end paired with a Node.js/Express API that persists orders to a MySQL database. The codebase emphasises readability, and a layered architecture.
 
 ## Features
 
-- 📋 Curated beverage menu with a guided ordering workflow.
-- 🛒 Client-side cart backed by persistent local storage.
-- ☕ Order submission pipeline that records each line item in MySQL.
-- 📊 Manager dashboard for monitoring and closing orders in real time.
-- 🧱 Clean architecture with clearly separated domain, application, infrastructure, and interface layers.
+- Curated beverage menu with a guided ordering workflow.
+- Client-side cart backed by persistent local storage.
+- Order submission pipeline that records each line item in MySQL.
+- Manager dashboard for monitoring and closing orders in real time.
+- Clean architecture with clearly separated domain, application, infrastructure, and interface layers.
 
 ## Project structure
 
@@ -99,11 +99,3 @@ Additional documentation lives under the [`docs/`](docs) directory:
 - [`api.md`](docs/api.md) – REST contract for the orders API.
 - [`frontend.md`](docs/frontend.md) – guidance on the static front-end modules.
 
-## Contributing
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Make your changes with accompanying tests or documentation updates.
-4. Submit a pull request detailing your improvements.
-
-Enjoy brewing ☕️ great user experiences!
